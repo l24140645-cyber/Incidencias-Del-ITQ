@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MapaIncidenciasActivity">
+
+    <!-- MapView ocupando toda la pantalla -->
+    <org.osmdroid.views.MapView
+        android:id="@+id/mapView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Toolbar flotante arriba -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/itq_guinda"
+        app:title="Mapa de Incidencias - ITQ"
+        app:titleTextColor="@color/white"
+        android:elevation="4dp" />
+
+    <!-- Botón para alternar tipo de mapa -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnCambiarTipoMapa"
+        style="@style/Widget.Material3.Button.ElevatedButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="64dp"
+        android:layout_marginEnd="16dp"
+        android:text="Satelital"
+        android:textColor="@color/itq_guinda"
+        app:icon="@android:drawable/ic_menu_mapmode"
+        app:iconTint="@color/itq_guinda"
+        android:elevation="6dp" />
+
+    <!-- Progress bar de carga -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="visible" />
+
+</FrameLayout>

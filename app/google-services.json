@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "873039375970",
+    "project_id": "insidencias-en-el-itq",
+    "storage_bucket": "insidencias-en-el-itq.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873039375970:android:dae91d5ded665b6910ab3b",
+        "android_client_info": {
+          "package_name": "com.itq.itqinsidencias"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXWs8t6UJs-ksdnLDt1yPe2K2CakrhUL8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
